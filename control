@@ -1,0 +1,9 @@
+Package: com.aflatoon.suite
+Name: AflatoonSuite
+Version: 5.1.0
+Architecture: iphoneos-arm64
+Description: Aflatoon Suite — الاوجود + تفكيك الحروف + تكرار الكلمات والأرقام + التفعيلات. منيو أسود/أزرق غامق. © حقوق أفلاطون وكردي.
+Maintainer: Aflatoon
+Author: Aflatoon
+Section: Tweaks
+Depends:
